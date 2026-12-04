@@ -1,7 +1,18 @@
 {
-  "last_update": "2026-12-04T10:57:44.875Z",
-  "current_hash": "11f62b57",
+  "last_update": "2026-12-04T10:58:19.345Z",
+  "current_hash": "2b01671d",
   "featured": [
+    {
+      "id": 275,
+      "slug": "fool_night",
+      "name": "fool_night",
+      "title": "Fool Night",
+      "title_english": "Fool Night",
+      "title_japanese": "Fool Night",
+      "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213457-gN5p1GZjK3zi.jpg",
+      "description": "",
+      "is_featured": true
+    },
     {
       "id": 274,
       "slug": "your_lie_in_april",
@@ -44,17 +55,6 @@
       "title_japanese": "Your Name",
       "poster_url": "https://m.media-amazon.com/images/I/91ckLZfJiBL._SL1500_.jpg",
       "description": "Your Name (Kimi no Na Wa) is a critically acclaimed 2016 anime film directed by Makoto Shinkai. It is a sci-fi, romantic fantasy about two teenagers—a rural girl and a Tokyo city boy—who mysteriously swap bodies in their sleep and must race against time and a cosmic disaster to save each other.",
-      "is_featured": true
-    },
-    {
-      "id": 187,
-      "slug": "x_tv_",
-      "name": "x_tv_",
-      "title": "Blue Lock S1",
-      "title_english": "X (TV)",
-      "title_japanese": "X (TV)",
-      "poster_url": "https://m.media-amazon.com/images/M/MV5BNWFlNmJkN2YtNGRiZS00NjExLTlmNmEtYzdiMTdiZmMzYzAwXkEyXkFqcGc@._V1_FMjpg_UY3000_.jpg",
-      "description": "",
       "is_featured": true
     }
   ],
