@@ -1,6 +1,6 @@
 {
-  "last_update": "2026-12-04T08:16:30.974Z",
-  "current_hash": "61fa1956",
+  "last_update": "2026-12-04T10:57:44.875Z",
+  "current_hash": "11f62b57",
   "featured": [
     {
       "id": 274,
@@ -118,6 +118,13 @@
   ],
   "recent": [
     {
+      "id": 275,
+      "slug": "fool_night",
+      "name": "fool_night",
+      "title": "Fool Night",
+      "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213457-gN5p1GZjK3zi.jpg"
+    },
+    {
       "id": 274,
       "slug": "your_lie_in_april",
       "name": "your_lie_in_april",
@@ -214,13 +221,6 @@
       "name": "my_hero_academia_season_5",
       "title": "My Hero Academia Season 5",
       "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx117193-E75BlZmDh1aB.jpg"
-    },
-    {
-      "id": 246,
-      "slug": "prison_school",
-      "name": "prison_school",
-      "title": "Prison School",
-      "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx20807-8nFoO0AUdGsy.jpg"
     }
   ]
 }
