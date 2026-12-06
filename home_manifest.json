@@ -1,6 +1,6 @@
 {
-  "last_update": "2026-12-06T08:42:39.792Z",
-  "current_hash": "2c814ac9",
+  "last_update": "2026-12-06T09:07:54.547Z",
+  "current_hash": "13ced45a",
   "featured": [
     {
       "id": 275,
@@ -118,6 +118,13 @@
   ],
   "recent": [
     {
+      "id": 286,
+      "slug": "cyberpunk_edgerunners_2",
+      "name": "cyberpunk_edgerunners_2",
+      "title": "Cyberpunk: Edgerunners 2",
+      "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx195539-4LdfmKIHzuxr.png"
+    },
+    {
       "id": 275,
       "slug": "fool_night",
       "name": "fool_night",
@@ -214,13 +221,6 @@
       "name": "classroom_of_the_elite_4th_season_second_year_first_semester",
       "title": "Classroom of the Elite 4th Season: Second Year, First Semester",
       "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx180745-OEZaBeEdWozn.png"
-    },
-    {
-      "id": 227,
-      "slug": "my_hero_academia_season_5",
-      "name": "my_hero_academia_season_5",
-      "title": "My Hero Academia Season 5",
-      "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx117193-E75BlZmDh1aB.jpg"
     }
   ]
 }
