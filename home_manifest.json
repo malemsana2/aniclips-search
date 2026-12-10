@@ -1,6 +1,6 @@
 {
-  "last_update": "2026-12-07T04:10:43.053Z",
-  "current_hash": "be913937",
+  "last_update": "2026-12-10T08:03:58.035Z",
+  "current_hash": "c4c08560",
   "featured": [
     {
       "id": 286,
@@ -10,6 +10,7 @@
       "title_english": "Cyberpunk: Edgerunners 2",
       "title_japanese": "Cyberpunk: Edgerunners 2",
       "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx195539-4LdfmKIHzuxr.png",
+      "background_url": null,
       "description": "",
       "is_featured": true
     },
@@ -21,6 +22,7 @@
       "title_english": "Fool Night",
       "title_japanese": "Fool Night",
       "poster_url": "https://scontent.fgau1-4.fna.fbcdn.net/v/t39.99422-6/891821339_1168960208989780_2423593493884222897_n.png?stp=dst-jpg_tt6&cstp=mx1080x1350&ctp=s640x640&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=NN6ZfP1is0UQ7kNvwHsDiLu&_nc_oc=Adps4zK7hwh5mySC4QCNiQTOdX1Pm1HHg14iEaYfC8Xdm_JM0p1yM4xLWsAc6xwwt9w&_nc_zt=14&_nc_ht=scontent.fgau1-4.fna&_nc_gid=yODUTW_vErhpSCUQ38wDTw&_nc_ss=7b389&oh=00_AQVT-uEXcWLZ74heyRaJn9EAoZcGaLRmYuOFswDKXT9GrQ&oe=6B1AA38F",
+      "background_url": null,
       "description": "",
       "is_featured": true
     },
@@ -32,6 +34,7 @@
       "title_english": "Your lie in April",
       "title_japanese": "Shigatsu wa Kimi no Uso",
       "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx20665-TLgkL8T8IRFd.png",
+      "background_url": null,
       "description": "",
       "is_featured": true
     },
@@ -43,6 +46,7 @@
       "title_english": "BLEACH: Thousand-Year Blood War - The Calamity",
       "title_japanese": "BLEACH: Sennen Kessen-hen - Kashin-tan",
       "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx185874-aU3e6tBT6wwA.jpg",
+      "background_url": null,
       "description": "",
       "is_featured": true
     },
@@ -54,6 +58,7 @@
       "title_english": "THE GHOST IN THE SHELL",
       "title_japanese": "Koukaku Kidoutai: THE GHOST IN THE SHELL",
       "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx177699-VHMezCGf48nM.jpg",
+      "background_url": null,
       "description": "",
       "is_featured": true
     }
@@ -65,7 +70,7 @@
       "name": "jujutsu_kaisen_season_2",
       "title": "JUJUTSU KAISEN Season 2",
       "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx145064-hSNRJM03pvv1.jpg",
-      "score": 552161
+      "score": 563799
     },
     {
       "id": 140,
@@ -73,7 +78,7 @@
       "name": "demon_slayer_kimetsu_no_yaiba_infinity_castle",
       "title": "Demon Slayer: Kimetsu no Yaiba Infinity Castle",
       "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx178788-zm3gtpB9TpRt.jpg",
-      "score": 331177
+      "score": 335178
     },
     {
       "id": 78,
@@ -81,7 +86,7 @@
       "name": "jujutsu_kaisen_season_3_the_culling_game_part_1",
       "title": "JUJUTSU KAISEN Season 3: The Culling Game Part 1",
       "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx172463-LnXqHzt74SJL.jpg",
-      "score": 246501
+      "score": 250345
     },
     {
       "id": 75,
@@ -89,7 +94,7 @@
       "name": "jujutsu_kaisen",
       "title": "JUJUTSU KAISEN",
       "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx113415-LHBAeoZDIsnF.jpg",
-      "score": 233920
+      "score": 238871
     },
     {
       "id": 69,
@@ -97,7 +102,7 @@
       "name": "solo_leveling_season_2_arise_from_the_shadow_",
       "title": "Solo Leveling Season 2 -Arise from the Shadow-",
       "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx176496-9BDMjAZGEbq4.png",
-      "score": 150735
+      "score": 152756
     },
     {
       "id": 101,
@@ -105,7 +110,7 @@
       "name": "demon_slayer_kimetsu_no_yaiba_hashira_training_arc",
       "title": "Demon Slayer: Kimetsu no Yaiba Hashira Training Arc",
       "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx166240-PBV7zukIHW7V.png",
-      "score": 146058
+      "score": 148246
     },
     {
       "id": 4,
@@ -113,7 +118,7 @@
       "name": "the_fragrant_flower_blooms_with_dignity",
       "title": "The Fragrant Flower Blooms With Dignity",
       "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx181444-Ut9DDUZdfHwg.jpg",
-      "score": 138201
+      "score": 140195
     }
   ],
   "recent": [
