@@ -1,6 +1,6 @@
 {
-  "last_update": "2026-12-10T08:03:58.035Z",
-  "current_hash": "c4c08560",
+  "last_update": "2026-12-10T08:28:24.247Z",
+  "current_hash": "aa7c51eb",
   "featured": [
     {
       "id": 286,
@@ -58,7 +58,7 @@
       "title_english": "THE GHOST IN THE SHELL",
       "title_japanese": "Koukaku Kidoutai: THE GHOST IN THE SHELL",
       "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx177699-VHMezCGf48nM.jpg",
-      "background_url": null,
+      "background_url": "https://i.ibb.co/Q3Mv0TVY/the-ghost-in-the-shell-bg.webp",
       "description": "",
       "is_featured": true
     }
@@ -123,6 +123,13 @@
   ],
   "recent": [
     {
+      "id": 263,
+      "slug": "the_ghost_in_the_shell",
+      "name": "the_ghost_in_the_shell",
+      "title": "THE GHOST IN THE SHELL",
+      "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx177699-VHMezCGf48nM.jpg"
+    },
+    {
       "id": 286,
       "slug": "cyberpunk_edgerunners_2",
       "name": "cyberpunk_edgerunners_2",
@@ -170,13 +177,6 @@
       "name": "rascal_does_not_dream_of_bunny_girl_senpai",
       "title": "Rascal Does Not Dream of Bunny Girl Senpai",
       "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx101291-wfEdgPqtfU0l.jpg"
-    },
-    {
-      "id": 263,
-      "slug": "the_ghost_in_the_shell",
-      "name": "the_ghost_in_the_shell",
-      "title": "THE GHOST IN THE SHELL",
-      "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx177699-VHMezCGf48nM.jpg"
     },
     {
       "id": 23,
