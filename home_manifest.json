@@ -1,6 +1,6 @@
 {
-  "last_update": "2026-12-11T12:58:11.192Z",
-  "current_hash": "78bfc2d7",
+  "last_update": "2026-12-11T13:00:29.658Z",
+  "current_hash": "f19b0007",
   "featured": [
     {
       "id": 286,
@@ -123,6 +123,41 @@
   ],
   "recent": [
     {
+      "id": 187,
+      "slug": "x_tv_",
+      "name": "x_tv_",
+      "title": "Blue Lock S1",
+      "poster_url": "https://m.media-amazon.com/images/M/MV5BNWFlNmJkN2YtNGRiZS00NjExLTlmNmEtYzdiMTdiZmMzYzAwXkEyXkFqcGc@._V1_FMjpg_UY3000_.jpg"
+    },
+    {
+      "id": 110,
+      "slug": "attack_on_titan",
+      "name": "attack_on_titan",
+      "title": "Attack on Titan",
+      "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx16498-buvcRTBx4NSm.jpg"
+    },
+    {
+      "id": 101,
+      "slug": "demon_slayer_kimetsu_no_yaiba_hashira_training_arc",
+      "name": "demon_slayer_kimetsu_no_yaiba_hashira_training_arc",
+      "title": "Demon Slayer: Kimetsu no Yaiba Hashira Training Arc",
+      "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx166240-PBV7zukIHW7V.png"
+    },
+    {
+      "id": 77,
+      "slug": "jujutsu_kaisen_season_2",
+      "name": "jujutsu_kaisen_season_2",
+      "title": "JUJUTSU KAISEN Season 2",
+      "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx145064-hSNRJM03pvv1.jpg"
+    },
+    {
+      "id": 71,
+      "slug": "chainsaw_man",
+      "name": "chainsaw_man",
+      "title": "Chainsaw Man",
+      "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx127230-DdP4vAdssLoz.png"
+    },
+    {
       "id": 275,
       "slug": "fool_night",
       "name": "fool_night",
@@ -191,41 +226,6 @@
       "name": "hyouka",
       "title": "Hyouka",
       "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx12189-zj5AWUYO53Fv.jpg"
-    },
-    {
-      "id": 253,
-      "slug": "sentenced_to_be_a_hero",
-      "name": "sentenced_to_be_a_hero",
-      "title": "Sentenced to Be a Hero",
-      "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx167152-O1pm6DWwifBD.jpg"
-    },
-    {
-      "id": 245,
-      "slug": "dr_stone_s02",
-      "name": "dr_stone_s02",
-      "title": "Dr. STONE S02",
-      "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx113936-D4eYd4XwslVI.jpg"
-    },
-    {
-      "id": 254,
-      "slug": "bleach_thousand_year_blood_war_the_conflict",
-      "name": "bleach_thousand_year_blood_war_the_conflict",
-      "title": "BLEACH: Thousand-Year Blood War - The Conflict",
-      "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx169755-Rqb7MjnzdTc6.jpg"
-    },
-    {
-      "id": 221,
-      "slug": "jojo_s_bizarre_adventure_stone_ocean",
-      "name": "jojo_s_bizarre_adventure_stone_ocean",
-      "title": "JoJo's Bizarre Adventure: STONE OCEAN",
-      "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx131942-rermlZ9lplHX.png"
-    },
-    {
-      "id": 251,
-      "slug": "attack_on_titan_final_season_part_1",
-      "name": "attack_on_titan_final_season_part_1",
-      "title": "Attack on Titan Final Season Part 1",
-      "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx110277-sKUNXAsWMNFw.jpg"
     }
   ]
 }
