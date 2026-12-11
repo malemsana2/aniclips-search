@@ -1,6 +1,6 @@
 {
-  "last_update": "2026-12-11T13:00:36.789Z",
-  "current_hash": "695eeef0",
+  "last_update": "2026-12-11T13:00:58.256Z",
+  "current_hash": "e462645b",
   "featured": [
     {
       "id": 286,
@@ -46,6 +46,18 @@
       "title_english": "BLEACH: Thousand-Year Blood War - The Calamity",
       "title_japanese": "BLEACH: Sennen Kessen-hen - Kashin-tan",
       "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx185874-aU3e6tBT6wwA.jpg",
+      "background_url": null,
+      "description": "",
+      "is_featured": true
+    },
+    {
+      "id": 232,
+      "slug": "weathering_with_you",
+      "name": "weathering_with_you",
+      "title": "Weathering With You",
+      "title_english": "Weathering With You",
+      "title_japanese": "Tenki no Ko",
+      "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx106286-5COcpd0J9VbL.png",
       "background_url": null,
       "description": "",
       "is_featured": true
@@ -110,6 +122,13 @@
     }
   ],
   "recent": [
+    {
+      "id": 232,
+      "slug": "weathering_with_you",
+      "name": "weathering_with_you",
+      "title": "Weathering With You",
+      "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx106286-5COcpd0J9VbL.png"
+    },
     {
       "id": 263,
       "slug": "the_ghost_in_the_shell",
@@ -207,13 +226,6 @@
       "name": "horimiya",
       "title": "Horimiya",
       "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx124080-3i22mRVPBS0T.jpg"
-    },
-    {
-      "id": 40,
-      "slug": "hyouka",
-      "name": "hyouka",
-      "title": "Hyouka",
-      "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx12189-zj5AWUYO53Fv.jpg"
     }
   ]
 }
