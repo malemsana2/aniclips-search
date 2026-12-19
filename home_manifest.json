@@ -1,7 +1,19 @@
 {
-  "last_update": "2026-12-19T07:43:25.401Z",
-  "current_hash": "29e214f0",
+  "last_update": "2026-12-19T07:44:29.025Z",
+  "current_hash": "981f33d5",
   "featured": [
+    {
+      "id": 308,
+      "slug": "call_of_the_night_season_2",
+      "name": "call_of_the_night_season_2",
+      "title": "Call of the Night Season 2",
+      "title_english": "Call of the Night Season 2",
+      "title_japanese": "Yofukashi no Uta Season 2",
+      "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx175914-VsbL90WzuqoM.jpg",
+      "background_url": null,
+      "description": "",
+      "is_featured": true
+    },
     {
       "id": 286,
       "slug": "cyberpunk_edgerunners_2",
@@ -47,18 +59,6 @@
       "title_japanese": "BLEACH: Sennen Kessen-hen - Kashin-tan",
       "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx185874-aU3e6tBT6wwA.jpg",
       "background_url": null,
-      "description": "",
-      "is_featured": true
-    },
-    {
-      "id": 232,
-      "slug": "weathering_with_you",
-      "name": "weathering_with_you",
-      "title": "Weathering With You",
-      "title_english": "Weathering With You",
-      "title_japanese": "Tenki no Ko",
-      "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx106286-5COcpd0J9VbL.png",
-      "background_url": "https://i.ibb.co/gb6D7yWr/weathering-with-you-bg.webp",
       "description": "",
       "is_featured": true
     }
