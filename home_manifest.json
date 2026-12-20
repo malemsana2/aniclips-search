@@ -1,6 +1,6 @@
 {
-  "last_update": "2026-12-20T08:29:01.215Z",
-  "current_hash": "dfbcf544",
+  "last_update": "2026-12-20T08:35:43.870Z",
+  "current_hash": "94c5641a",
   "featured": [
     {
       "id": 308,
@@ -164,6 +164,13 @@
   ],
   "recent": [
     {
+      "id": 167,
+      "slug": "link_click",
+      "name": "link_click",
+      "title": "Link Click",
+      "poster_url": "https://image.pmgstatic.com/cache/resized/w936/files/images/film/posters/165/999/165999808_471182.jpg"
+    },
+    {
       "id": 275,
       "slug": "fool_night",
       "name": "fool_night",
@@ -260,13 +267,6 @@
       "name": "bleach_thousand_year_blood_war_the_calamity",
       "title": "BLEACH: Thousand-Year Blood War - The Calamity",
       "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx185874-aU3e6tBT6wwA.jpg"
-    },
-    {
-      "id": 264,
-      "slug": "rascal_does_not_dream_of_bunny_girl_senpai",
-      "name": "rascal_does_not_dream_of_bunny_girl_senpai",
-      "title": "Rascal Does Not Dream of Bunny Girl Senpai",
-      "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx101291-wfEdgPqtfU0l.jpg"
     }
   ]
 }
