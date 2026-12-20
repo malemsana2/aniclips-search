@@ -1,6 +1,6 @@
 {
-  "last_update": "2026-12-20T08:22:14.762Z",
-  "current_hash": "e62e7d0e",
+  "last_update": "2026-12-20T08:25:31.491Z",
+  "current_hash": "4b798f95",
   "featured": [
     {
       "id": 308,
@@ -45,8 +45,8 @@
       "title": "Fool Night",
       "title_english": "Fool Night",
       "title_japanese": "Fool Night",
-      "poster_url": "https://i.ibb.co/Gf8Rgq4j/fool-night-poster.webp",
-      "background_url": "https://sm.ign.com/ign_in/screenshot/default/fool-night_t33e.jpg",
+      "poster_url": "https://assets.st-note.com/production/uploads/images/345161426/picture_pc_109c75f795478a25fd2f30233735d49c.jpg",
+      "background_url": "https://assets.st-note.com/production/uploads/images/345161426/picture_pc_109c75f795478a25fd2f30233735d49c.jpg",
       "description": "",
       "genres": [
         "Drama",
@@ -164,18 +164,18 @@
   ],
   "recent": [
     {
+      "id": 275,
+      "slug": "fool_night",
+      "name": "fool_night",
+      "title": "Fool Night",
+      "poster_url": "https://assets.st-note.com/production/uploads/images/345161426/picture_pc_109c75f795478a25fd2f30233735d49c.jpg"
+    },
+    {
       "id": 308,
       "slug": "call_of_the_night_season_2",
       "name": "call_of_the_night_season_2",
       "title": "Call of the Night Season 2",
       "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx175914-VsbL90WzuqoM.jpg"
-    },
-    {
-      "id": 275,
-      "slug": "fool_night",
-      "name": "fool_night",
-      "title": "Fool Night",
-      "poster_url": "https://i.ibb.co/Gf8Rgq4j/fool-night-poster.webp"
     },
     {
       "id": 232,
