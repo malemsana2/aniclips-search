@@ -1,6 +1,6 @@
 {
-  "last_update": "2026-12-19T07:44:29.025Z",
-  "current_hash": "981f33d5",
+  "last_update": "2026-12-20T05:30:23.876Z",
+  "current_hash": "48c17cb4",
   "featured": [
     {
       "id": 308,
@@ -12,6 +12,8 @@
       "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx175914-VsbL90WzuqoM.jpg",
       "background_url": null,
       "description": "",
+      "genres": [],
+      "categories": [],
       "is_featured": true
     },
     {
@@ -24,6 +26,8 @@
       "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx195539-4LdfmKIHzuxr.png",
       "background_url": null,
       "description": "",
+      "genres": [],
+      "categories": [],
       "is_featured": true
     },
     {
@@ -36,6 +40,8 @@
       "poster_url": "https://i.ibb.co/Gf8Rgq4j/fool-night-poster.webp",
       "background_url": null,
       "description": "",
+      "genres": [],
+      "categories": [],
       "is_featured": true
     },
     {
@@ -48,6 +54,8 @@
       "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx20665-TLgkL8T8IRFd.png",
       "background_url": null,
       "description": "",
+      "genres": [],
+      "categories": [],
       "is_featured": true
     },
     {
@@ -60,6 +68,8 @@
       "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx185874-aU3e6tBT6wwA.jpg",
       "background_url": null,
       "description": "",
+      "genres": [],
+      "categories": [],
       "is_featured": true
     }
   ],
@@ -70,7 +80,7 @@
       "name": "jujutsu_kaisen_season_2",
       "title": "JUJUTSU KAISEN Season 2",
       "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx145064-hSNRJM03pvv1.jpg",
-      "score": 603715
+      "score": 610468
     },
     {
       "id": 140,
@@ -78,7 +88,7 @@
       "name": "demon_slayer_kimetsu_no_yaiba_infinity_castle",
       "title": "Demon Slayer: Kimetsu no Yaiba Infinity Castle",
       "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx178788-zm3gtpB9TpRt.jpg",
-      "score": 349395
+      "score": 351709
     },
     {
       "id": 78,
@@ -86,7 +96,7 @@
       "name": "jujutsu_kaisen_season_3_the_culling_game_part_1",
       "title": "JUJUTSU KAISEN Season 3: The Culling Game Part 1",
       "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx172463-LnXqHzt74SJL.jpg",
-      "score": 265983
+      "score": 268910
     },
     {
       "id": 75,
@@ -94,7 +104,7 @@
       "name": "jujutsu_kaisen",
       "title": "JUJUTSU KAISEN",
       "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx113415-LHBAeoZDIsnF.jpg",
-      "score": 253151
+      "score": 254908
     },
     {
       "id": 69,
@@ -102,7 +112,7 @@
       "name": "solo_leveling_season_2_arise_from_the_shadow_",
       "title": "Solo Leveling Season 2 -Arise from the Shadow-",
       "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx176496-9BDMjAZGEbq4.png",
-      "score": 164925
+      "score": 173580
     },
     {
       "id": 101,
@@ -110,7 +120,7 @@
       "name": "demon_slayer_kimetsu_no_yaiba_hashira_training_arc",
       "title": "Demon Slayer: Kimetsu no Yaiba Hashira Training Arc",
       "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx166240-PBV7zukIHW7V.png",
-      "score": 154659
+      "score": 155452
     },
     {
       "id": 4,
@@ -118,7 +128,7 @@
       "name": "the_fragrant_flower_blooms_with_dignity",
       "title": "The Fragrant Flower Blooms With Dignity",
       "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx181444-Ut9DDUZdfHwg.jpg",
-      "score": 147078
+      "score": 148256
     }
   ],
   "recent": [
