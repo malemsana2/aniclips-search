@@ -1,6 +1,6 @@
 {
-  "last_update": "2026-12-23T01:11:04.958Z",
-  "current_hash": "719ab15a",
+  "last_update": "2026-12-23T01:16:28.318Z",
+  "current_hash": "3c6872b7",
   "featured": [
     {
       "id": 308,
@@ -58,28 +58,6 @@
         "romance-drama",
         "scifi-mecha",
         "dark-horror-psychological"
-      ],
-      "is_featured": true
-    },
-    {
-      "id": 274,
-      "slug": "your_lie_in_april",
-      "name": "your_lie_in_april",
-      "title": "Your lie in April",
-      "title_english": "Your lie in April",
-      "title_japanese": "Shigatsu wa Kimi no Uso",
-      "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx20665-TLgkL8T8IRFd.png",
-      "background_url": "https://i.ibb.co/MD26TRY4/your-lie-in-april-bg.webp",
-      "description": "",
-      "genres": [
-        "Drama",
-        "Music",
-        "Romance",
-        "Slice of Life"
-      ],
-      "categories": [
-        "romance-drama",
-        "comedy-slice-of-life"
       ],
       "is_featured": true
     },
