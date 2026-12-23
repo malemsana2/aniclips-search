@@ -1,6 +1,6 @@
 {
-  "last_update": "2026-12-23T01:18:28.242Z",
-  "current_hash": "b878f751",
+  "last_update": "2026-12-23T01:18:34.803Z",
+  "current_hash": "c02d424f",
   "featured": [
     {
       "id": 308,
@@ -35,6 +35,29 @@
         "action-shonen",
         "romance-drama",
         "scifi-mecha"
+      ],
+      "is_featured": true
+    },
+    {
+      "id": 275,
+      "slug": "fool_night",
+      "name": "fool_night",
+      "title": "Fool Night",
+      "title_english": "Fool Night",
+      "title_japanese": "Fool Night",
+      "poster_url": "https://assets.st-note.com/production/uploads/images/345161426/picture_pc_109c75f795478a25fd2f30233735d49c.jpg",
+      "background_url": "https://assets.st-note.com/production/uploads/images/345161426/picture_pc_109c75f795478a25fd2f30233735d49c.jpg",
+      "description": "",
+      "genres": [
+        "Drama",
+        "Psychological",
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "categories": [
+        "romance-drama",
+        "scifi-mecha",
+        "dark-horror-psychological"
       ],
       "is_featured": true
     },
