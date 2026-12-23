@@ -1,6 +1,6 @@
 {
-  "last_update": "2026-12-23T01:18:15.326Z",
-  "current_hash": "c38cd089",
+  "last_update": "2026-12-23T01:18:28.242Z",
+  "current_hash": "b878f751",
   "featured": [
     {
       "id": 308,
@@ -35,6 +35,28 @@
         "action-shonen",
         "romance-drama",
         "scifi-mecha"
+      ],
+      "is_featured": true
+    },
+    {
+      "id": 167,
+      "slug": "link_click",
+      "name": "link_click",
+      "title": "Link Click",
+      "title_english": "Link Click",
+      "title_japanese": "Shiguang Dailiren",
+      "poster_url": "https://image.pmgstatic.com/cache/resized/w936/files/images/film/posters/165/999/165999808_471182.jpg",
+      "background_url": "https://i.ibb.co/rRgT9h4w/link-click-bg.webp",
+      "description": "",
+      "genres": [
+        "Drama",
+        "Mystery",
+        "Supernatural",
+        "Thriller"
+      ],
+      "categories": [
+        "romance-drama",
+        "dark-horror-psychological"
       ],
       "is_featured": true
     }
