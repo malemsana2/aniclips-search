@@ -1,7 +1,21 @@
 {
-  "last_update": "2026-12-23T01:19:04.464Z",
-  "current_hash": "4677b6c8",
+  "last_update": "2026-12-23T01:19:14.943Z",
+  "current_hash": "2008db25",
   "featured": [
+    {
+      "id": 308,
+      "slug": "call_of_the_night_season_2",
+      "name": "call_of_the_night_season_2",
+      "title": "Call of the Night Season 2",
+      "title_english": "Call of the Night Season 2",
+      "title_japanese": "Yofukashi no Uta Season 2",
+      "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx175914-VsbL90WzuqoM.jpg",
+      "background_url": "https://i.ibb.co/bjv1D4k4/call-of-the-night-season-2-bg.webp",
+      "description": "",
+      "genres": [],
+      "categories": [],
+      "is_featured": true
+    },
     {
       "id": 286,
       "slug": "cyberpunk_edgerunners_2",
@@ -25,22 +39,24 @@
       "is_featured": true
     },
     {
-      "id": 219,
-      "slug": "vinland_saga_season_2",
-      "name": "vinland_saga_season_2",
-      "title": "Vinland Saga Season 2",
-      "title_english": "Vinland Saga Season 2",
-      "title_japanese": "VINLAND SAGA SEASON 2",
-      "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx136430-gsBsJjA7hGh9.jpg",
-      "background_url": "https://image.tmdb.org/t/p/original/kHEaMqz3aHNoALObMTOJcOe8eK8.jpg",
+      "id": 275,
+      "slug": "fool_night",
+      "name": "fool_night",
+      "title": "Fool Night",
+      "title_english": "Fool Night",
+      "title_japanese": "Fool Night",
+      "poster_url": "https://assets.st-note.com/production/uploads/images/345161426/picture_pc_109c75f795478a25fd2f30233735d49c.jpg",
+      "background_url": "https://assets.st-note.com/production/uploads/images/345161426/picture_pc_109c75f795478a25fd2f30233735d49c.jpg",
       "description": "",
       "genres": [
-        "Action",
-        "Adventure",
-        "Drama"
+        "Drama",
+        "Psychological",
+        "Sci-Fi",
+        "Thriller"
       ],
       "categories": [
-        "action-shonen",
+        "romance-drama",
+        "scifi-mecha",
         "dark-horror-psychological"
       ],
       "is_featured": true
