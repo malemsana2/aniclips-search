@@ -1,6 +1,6 @@
 {
-  "last_update": "2026-12-23T01:16:37.815Z",
-  "current_hash": "1925bde3",
+  "last_update": "2026-12-23T01:17:52.652Z",
+  "current_hash": "12631d70",
   "featured": [
     {
       "id": 308,
@@ -14,71 +14,6 @@
       "description": "",
       "genres": [],
       "categories": [],
-      "is_featured": true
-    },
-    {
-      "id": 286,
-      "slug": "cyberpunk_edgerunners_2",
-      "name": "cyberpunk_edgerunners_2",
-      "title": "Cyberpunk: Edgerunners 2",
-      "title_english": "Cyberpunk: Edgerunners 2",
-      "title_japanese": "Cyberpunk: Edgerunners 2",
-      "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx195539-4LdfmKIHzuxr.png",
-      "background_url": "https://a.storyblok.com/f/178900/1080x1350/16bcbb101f/cyberpunk-edgerunners-2-visual-vertical.jpg/m/filters:quality(95)format(webp)",
-      "description": "",
-      "genres": [
-        "Action",
-        "Drama",
-        "Sci-Fi"
-      ],
-      "categories": [
-        "action-shonen",
-        "romance-drama",
-        "scifi-mecha"
-      ],
-      "is_featured": true
-    },
-    {
-      "id": 275,
-      "slug": "fool_night",
-      "name": "fool_night",
-      "title": "Fool Night",
-      "title_english": "Fool Night",
-      "title_japanese": "Fool Night",
-      "poster_url": "https://assets.st-note.com/production/uploads/images/345161426/picture_pc_109c75f795478a25fd2f30233735d49c.jpg",
-      "background_url": "https://assets.st-note.com/production/uploads/images/345161426/picture_pc_109c75f795478a25fd2f30233735d49c.jpg",
-      "description": "",
-      "genres": [
-        "Drama",
-        "Psychological",
-        "Sci-Fi",
-        "Thriller"
-      ],
-      "categories": [
-        "romance-drama",
-        "scifi-mecha",
-        "dark-horror-psychological"
-      ],
-      "is_featured": true
-    },
-    {
-      "id": 266,
-      "slug": "bleach_thousand_year_blood_war_the_calamity",
-      "name": "bleach_thousand_year_blood_war_the_calamity",
-      "title": "BLEACH: Thousand-Year Blood War - The Calamity",
-      "title_english": "BLEACH: Thousand-Year Blood War - The Calamity",
-      "title_japanese": "BLEACH: Sennen Kessen-hen - Kashin-tan",
-      "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx185874-aU3e6tBT6wwA.jpg",
-      "background_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQOJ63uSYmUv23fsgDkmutH9r8mpMcgM_mbsn3X5nw8TxBffPpKw783GZw&s=10",
-      "description": "",
-      "genres": [
-        "Action",
-        "Adventure",
-        "Supernatural"
-      ],
-      "categories": [
-        "action-shonen"
-      ],
       "is_featured": true
     },
     {
