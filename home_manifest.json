@@ -1,6 +1,6 @@
 {
-  "last_update": "2026-12-23T01:08:33.973Z",
-  "current_hash": "4a9ffe45",
+  "last_update": "2026-12-23T01:11:04.958Z",
+  "current_hash": "719ab15a",
   "featured": [
     {
       "id": 308,
@@ -164,6 +164,13 @@
   ],
   "recent": [
     {
+      "id": 219,
+      "slug": "vinland_saga_season_2",
+      "name": "vinland_saga_season_2",
+      "title": "Vinland Saga Season 2",
+      "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx136430-gsBsJjA7hGh9.jpg"
+    },
+    {
       "id": 167,
       "slug": "link_click",
       "name": "link_click",
@@ -260,13 +267,6 @@
       "name": "super_cube",
       "title": "Super Cube",
       "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx166442-JTkdzIQpgf8M.jpg"
-    },
-    {
-      "id": 266,
-      "slug": "bleach_thousand_year_blood_war_the_calamity",
-      "name": "bleach_thousand_year_blood_war_the_calamity",
-      "title": "BLEACH: Thousand-Year Blood War - The Calamity",
-      "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx185874-aU3e6tBT6wwA.jpg"
     }
   ]
 }
