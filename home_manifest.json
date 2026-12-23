@@ -1,6 +1,6 @@
 {
-  "last_update": "2026-12-23T01:16:28.318Z",
-  "current_hash": "3c6872b7",
+  "last_update": "2026-12-23T01:16:37.815Z",
+  "current_hash": "1925bde3",
   "featured": [
     {
       "id": 308,
@@ -78,6 +78,27 @@
       ],
       "categories": [
         "action-shonen"
+      ],
+      "is_featured": true
+    },
+    {
+      "id": 219,
+      "slug": "vinland_saga_season_2",
+      "name": "vinland_saga_season_2",
+      "title": "Vinland Saga Season 2",
+      "title_english": "Vinland Saga Season 2",
+      "title_japanese": "VINLAND SAGA SEASON 2",
+      "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx136430-gsBsJjA7hGh9.jpg",
+      "background_url": "https://image.tmdb.org/t/p/original/kHEaMqz3aHNoALObMTOJcOe8eK8.jpg",
+      "description": "",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama"
+      ],
+      "categories": [
+        "action-shonen",
+        "dark-horror-psychological"
       ],
       "is_featured": true
     }
