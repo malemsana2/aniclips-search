@@ -1,7 +1,29 @@
 {
-  "last_update": "2026-12-23T01:18:57.384Z",
-  "current_hash": "bd234280",
+  "last_update": "2026-12-23T01:19:04.464Z",
+  "current_hash": "4677b6c8",
   "featured": [
+    {
+      "id": 286,
+      "slug": "cyberpunk_edgerunners_2",
+      "name": "cyberpunk_edgerunners_2",
+      "title": "Cyberpunk: Edgerunners 2",
+      "title_english": "Cyberpunk: Edgerunners 2",
+      "title_japanese": "Cyberpunk: Edgerunners 2",
+      "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx195539-4LdfmKIHzuxr.png",
+      "background_url": "https://a.storyblok.com/f/178900/1080x1350/16bcbb101f/cyberpunk-edgerunners-2-visual-vertical.jpg/m/filters:quality(95)format(webp)",
+      "description": "",
+      "genres": [
+        "Action",
+        "Drama",
+        "Sci-Fi"
+      ],
+      "categories": [
+        "action-shonen",
+        "romance-drama",
+        "scifi-mecha"
+      ],
+      "is_featured": true
+    },
     {
       "id": 219,
       "slug": "vinland_saga_season_2",
