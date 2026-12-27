@@ -1,6 +1,6 @@
 {
-  "last_update": "2026-12-27T04:43:49.476Z",
-  "current_hash": "d9b7f899",
+  "last_update": "2026-12-27T04:47:10.505Z",
+  "current_hash": "9c87d146",
   "featured": [
     {
       "id": 331,
@@ -9,8 +9,8 @@
       "title": "Tokyo Ghoul",
       "title_english": "Tokyo Ghoul",
       "title_japanese": "Tokyo Ghoul",
-      "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b20605-k665mVkSug8D.jpg",
-      "background_url": null,
+      "poster_url": "https://image.tmdb.org/t/p/original/aLxFcCflyF7zPDZ65gZvkTfYjw0.jpg",
+      "background_url": "https://i.ibb.co/DP9tTSRk/tokyo-ghoul-bg.webp",
       "description": "",
       "genres": [
         "Action",
@@ -182,7 +182,7 @@
       "slug": "tokyo_ghoul",
       "name": "tokyo_ghoul",
       "title": "Tokyo Ghoul",
-      "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b20605-k665mVkSug8D.jpg"
+      "poster_url": "https://image.tmdb.org/t/p/original/aLxFcCflyF7zPDZ65gZvkTfYjw0.jpg"
     },
     {
       "id": 219,
