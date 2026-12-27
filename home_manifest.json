@@ -1,6 +1,6 @@
 {
-  "last_update": "2026-12-27T01:36:53.188Z",
-  "current_hash": "1f60698f",
+  "last_update": "2026-12-27T01:37:16.669Z",
+  "current_hash": "03d79c89",
   "featured": [
     {
       "id": 219,
@@ -70,6 +70,27 @@
       ],
       "is_featured": true,
       "featured_order": 3
+    },
+    {
+      "id": 254,
+      "slug": "bleach_thousand_year_blood_war_the_conflict",
+      "name": "bleach_thousand_year_blood_war_the_conflict",
+      "title": "BLEACH: Thousand-Year Blood War - The Conflict",
+      "title_english": "BLEACH: Thousand-Year Blood War - The Conflict",
+      "title_japanese": "BLEACH: Sennen Kessen-hen - Soukoku-tan",
+      "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx169755-Rqb7MjnzdTc6.jpg",
+      "background_url": null,
+      "description": "",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Supernatural"
+      ],
+      "categories": [
+        "action-shonen"
+      ],
+      "is_featured": true,
+      "featured_order": 4
     },
     {
       "id": 331,
