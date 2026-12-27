@@ -1,6 +1,6 @@
 {
-  "last_update": "2026-12-27T04:49:53.291Z",
-  "current_hash": "f502683a",
+  "last_update": "2026-12-27T04:53:16.585Z",
+  "current_hash": "d8f4f289",
   "featured": [
     {
       "id": 331,
@@ -103,8 +103,8 @@
       "title": "BLEACH: Thousand-Year Blood War - The Conflict",
       "title_english": "BLEACH: Thousand-Year Blood War - The Conflict",
       "title_japanese": "BLEACH: Sennen Kessen-hen - Soukoku-tan",
-      "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx169755-Rqb7MjnzdTc6.jpg",
-      "background_url": null,
+      "poster_url": "https://image.tmdb.org/t/p/original/jLqdElvqT4rGdCCRpeMSrhvDSI2.jpg",
+      "background_url": "https://images.static-bluray.com/reviews/35061_1.jpg",
       "description": "",
       "genres": [
         "Action",
@@ -177,6 +177,13 @@
     }
   ],
   "recent": [
+    {
+      "id": 254,
+      "slug": "bleach_thousand_year_blood_war_the_conflict",
+      "name": "bleach_thousand_year_blood_war_the_conflict",
+      "title": "BLEACH: Thousand-Year Blood War - The Conflict",
+      "poster_url": "https://image.tmdb.org/t/p/original/jLqdElvqT4rGdCCRpeMSrhvDSI2.jpg"
+    },
     {
       "id": 219,
       "slug": "vinland_saga_season_2",
@@ -274,13 +281,6 @@
       "name": "your_name",
       "title": "Your Name",
       "poster_url": "https://m.media-amazon.com/images/I/91ckLZfJiBL._SL1500_.jpg"
-    },
-    {
-      "id": 274,
-      "slug": "your_lie_in_april",
-      "name": "your_lie_in_april",
-      "title": "Your lie in April",
-      "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx20665-TLgkL8T8IRFd.png"
     }
   ]
 }
