@@ -1,6 +1,6 @@
 {
-  "last_update": "2026-12-27T04:47:10.505Z",
-  "current_hash": "9c87d146",
+  "last_update": "2026-12-27T04:49:53.291Z",
+  "current_hash": "f502683a",
   "featured": [
     {
       "id": 331,
@@ -34,7 +34,7 @@
       "title": "Vinland Saga Season 2",
       "title_english": "Vinland Saga Season 2",
       "title_japanese": "VINLAND SAGA SEASON 2",
-      "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx136430-gsBsJjA7hGh9.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/original/kHEaMqz3aHNoALObMTOJcOe8eK8.jpg",
       "background_url": "https://image.tmdb.org/t/p/original/kHEaMqz3aHNoALObMTOJcOe8eK8.jpg",
       "description": "",
       "genres": [
@@ -178,18 +178,18 @@
   ],
   "recent": [
     {
+      "id": 219,
+      "slug": "vinland_saga_season_2",
+      "name": "vinland_saga_season_2",
+      "title": "Vinland Saga Season 2",
+      "poster_url": "https://image.tmdb.org/t/p/original/kHEaMqz3aHNoALObMTOJcOe8eK8.jpg"
+    },
+    {
       "id": 331,
       "slug": "tokyo_ghoul",
       "name": "tokyo_ghoul",
       "title": "Tokyo Ghoul",
       "poster_url": "https://image.tmdb.org/t/p/original/aLxFcCflyF7zPDZ65gZvkTfYjw0.jpg"
-    },
-    {
-      "id": 219,
-      "slug": "vinland_saga_season_2",
-      "name": "vinland_saga_season_2",
-      "title": "Vinland Saga Season 2",
-      "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx136430-gsBsJjA7hGh9.jpg"
     },
     {
       "id": 167,
