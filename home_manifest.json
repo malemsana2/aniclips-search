@@ -1,29 +1,7 @@
 {
-  "last_update": "2026-12-27T15:30:26.298Z",
-  "current_hash": "366f43b1",
+  "last_update": "2026-12-27T15:30:34.073Z",
+  "current_hash": "779b32d9",
   "featured": [
-    {
-      "id": 219,
-      "slug": "vinland_saga_season_2",
-      "name": "vinland_saga_season_2",
-      "title": "Vinland Saga Season 2",
-      "title_english": "Vinland Saga Season 2",
-      "title_japanese": "VINLAND SAGA SEASON 2",
-      "poster_url": "https://image.tmdb.org/t/p/original/kHEaMqz3aHNoALObMTOJcOe8eK8.jpg",
-      "background_url": "https://image.tmdb.org/t/p/original/kHEaMqz3aHNoALObMTOJcOe8eK8.jpg",
-      "description": "",
-      "genres": [
-        "Action",
-        "Adventure",
-        "Drama"
-      ],
-      "categories": [
-        "action-shonen",
-        "dark-horror-psychological"
-      ],
-      "is_featured": true,
-      "featured_order": 0
-    },
     {
       "id": 331,
       "slug": "tokyo_ghoul",
@@ -41,6 +19,28 @@
         "Mystery",
         "Psychological",
         "Supernatural"
+      ],
+      "categories": [
+        "action-shonen",
+        "dark-horror-psychological"
+      ],
+      "is_featured": true,
+      "featured_order": 0
+    },
+    {
+      "id": 219,
+      "slug": "vinland_saga_season_2",
+      "name": "vinland_saga_season_2",
+      "title": "Vinland Saga Season 2",
+      "title_english": "Vinland Saga Season 2",
+      "title_japanese": "VINLAND SAGA SEASON 2",
+      "poster_url": "https://image.tmdb.org/t/p/original/kHEaMqz3aHNoALObMTOJcOe8eK8.jpg",
+      "background_url": "https://image.tmdb.org/t/p/original/kHEaMqz3aHNoALObMTOJcOe8eK8.jpg",
+      "description": "",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama"
       ],
       "categories": [
         "action-shonen",
