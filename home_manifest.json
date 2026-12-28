@@ -1,6 +1,6 @@
 {
-  "last_update": "2026-12-28T07:29:31.320Z",
-  "current_hash": "f7fcb056",
+  "last_update": "2026-12-28T07:29:44.519Z",
+  "current_hash": "4cfd6f6a",
   "featured": [
     {
       "id": 331,
@@ -97,25 +97,26 @@
       "featured_order": 3
     },
     {
-      "id": 254,
-      "slug": "bleach_thousand_year_blood_war_the_conflict",
-      "name": "bleach_thousand_year_blood_war_the_conflict",
-      "title": "BLEACH: Thousand-Year Blood War - The Conflict",
-      "title_english": "BLEACH: Thousand-Year Blood War - The Conflict",
-      "title_japanese": "BLEACH: Sennen Kessen-hen - Soukoku-tan",
-      "poster_url": "https://image.tmdb.org/t/p/original/jLqdElvqT4rGdCCRpeMSrhvDSI2.jpg",
-      "background_url": "https://images.static-bluray.com/reviews/35061_1.jpg",
+      "id": 332,
+      "slug": "haikyu_3rd_season",
+      "name": "haikyu_3rd_season",
+      "title": "HAIKYU!! 3rd Season",
+      "title_english": "HAIKYU!! 3rd Season",
+      "title_japanese": "Haikyuu!!: Karasuno Koukou VS Shiratorizawa Gakuen Koukou",
+      "poster_url": "https://images.justwatch.com/poster/199385768/s718/season-3.jpg",
+      "background_url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2021/04/Haikyuu-GetsVolleyballRight-FeatureImage.jpeg?w=1200&h=675&fit=crop",
       "description": "",
       "genres": [
-        "Action",
-        "Adventure",
-        "Supernatural"
+        "Comedy",
+        "Drama",
+        "Sports"
       ],
       "categories": [
-        "action-shonen"
+        "comedy-slice-of-life",
+        "sports"
       ],
       "is_featured": true,
-      "featured_order": 4
+      "featured_order": null
     }
   ],
   "trending": [
