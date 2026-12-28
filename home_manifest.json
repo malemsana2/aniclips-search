@@ -1,7 +1,29 @@
 {
-  "last_update": "2026-12-28T07:29:44.519Z",
-  "current_hash": "4cfd6f6a",
+  "last_update": "2026-12-28T07:29:51.259Z",
+  "current_hash": "fcc7ed0a",
   "featured": [
+    {
+      "id": 332,
+      "slug": "haikyu_3rd_season",
+      "name": "haikyu_3rd_season",
+      "title": "HAIKYU!! 3rd Season",
+      "title_english": "HAIKYU!! 3rd Season",
+      "title_japanese": "Haikyuu!!: Karasuno Koukou VS Shiratorizawa Gakuen Koukou",
+      "poster_url": "https://images.justwatch.com/poster/199385768/s718/season-3.jpg",
+      "background_url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2021/04/Haikyuu-GetsVolleyballRight-FeatureImage.jpeg?w=1200&h=675&fit=crop",
+      "description": "",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Sports"
+      ],
+      "categories": [
+        "comedy-slice-of-life",
+        "sports"
+      ],
+      "is_featured": true,
+      "featured_order": 0
+    },
     {
       "id": 331,
       "slug": "tokyo_ghoul",
@@ -25,7 +47,7 @@
         "dark-horror-psychological"
       ],
       "is_featured": true,
-      "featured_order": 0
+      "featured_order": 1
     },
     {
       "id": 219,
@@ -47,7 +69,7 @@
         "dark-horror-psychological"
       ],
       "is_featured": true,
-      "featured_order": 1
+      "featured_order": 2
     },
     {
       "id": 286,
@@ -70,7 +92,7 @@
         "scifi-mecha"
       ],
       "is_featured": true,
-      "featured_order": 2
+      "featured_order": 3
     },
     {
       "id": 275,
@@ -94,29 +116,7 @@
         "dark-horror-psychological"
       ],
       "is_featured": true,
-      "featured_order": 3
-    },
-    {
-      "id": 332,
-      "slug": "haikyu_3rd_season",
-      "name": "haikyu_3rd_season",
-      "title": "HAIKYU!! 3rd Season",
-      "title_english": "HAIKYU!! 3rd Season",
-      "title_japanese": "Haikyuu!!: Karasuno Koukou VS Shiratorizawa Gakuen Koukou",
-      "poster_url": "https://images.justwatch.com/poster/199385768/s718/season-3.jpg",
-      "background_url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2021/04/Haikyuu-GetsVolleyballRight-FeatureImage.jpeg?w=1200&h=675&fit=crop",
-      "description": "",
-      "genres": [
-        "Comedy",
-        "Drama",
-        "Sports"
-      ],
-      "categories": [
-        "comedy-slice-of-life",
-        "sports"
-      ],
-      "is_featured": true,
-      "featured_order": null
+      "featured_order": 4
     }
   ],
   "trending": [
