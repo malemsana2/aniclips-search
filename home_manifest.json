@@ -1,7 +1,31 @@
 {
-  "last_update": "2026-12-30T04:45:30.540Z",
-  "current_hash": "6efbf429",
+  "last_update": "2026-12-30T04:45:59.253Z",
+  "current_hash": "81f00a38",
   "featured": [
+    {
+      "id": 343,
+      "slug": "marriagetoxin",
+      "name": "marriagetoxin",
+      "title": "MARRIAGETOXIN",
+      "title_english": "MARRIAGETOXIN",
+      "title_japanese": "MARRIAGETOXIN",
+      "poster_url": "https://m.media-amazon.com/images/I/81w2qSy9kbL._AC_UF1000,1000_QL80_.jpg",
+      "background_url": "https://www.animationmagazine.net/wordpress/wp-content/uploads/MarriageToxin000003.503.jpg",
+      "description": "",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "categories": [
+        "action-shonen",
+        "romance-drama",
+        "comedy-slice-of-life"
+      ],
+      "is_featured": true,
+      "featured_order": 0
+    },
     {
       "id": 332,
       "slug": "haikyu_3rd_season",
@@ -22,7 +46,7 @@
         "sports"
       ],
       "is_featured": true,
-      "featured_order": 0
+      "featured_order": 1
     },
     {
       "id": 331,
@@ -47,7 +71,7 @@
         "dark-horror-psychological"
       ],
       "is_featured": true,
-      "featured_order": 1
+      "featured_order": 2
     },
     {
       "id": 219,
@@ -69,7 +93,7 @@
         "dark-horror-psychological"
       ],
       "is_featured": true,
-      "featured_order": 2
+      "featured_order": 3
     },
     {
       "id": 286,
@@ -92,31 +116,7 @@
         "scifi-mecha"
       ],
       "is_featured": true,
-      "featured_order": 3
-    },
-    {
-      "id": 343,
-      "slug": "marriagetoxin",
-      "name": "marriagetoxin",
-      "title": "MARRIAGETOXIN",
-      "title_english": "MARRIAGETOXIN",
-      "title_japanese": "MARRIAGETOXIN",
-      "poster_url": "https://m.media-amazon.com/images/I/81w2qSy9kbL._AC_UF1000,1000_QL80_.jpg",
-      "background_url": "https://www.animationmagazine.net/wordpress/wp-content/uploads/MarriageToxin000003.503.jpg",
-      "description": "",
-      "genres": [
-        "Action",
-        "Comedy",
-        "Drama",
-        "Romance"
-      ],
-      "categories": [
-        "action-shonen",
-        "romance-drama",
-        "comedy-slice-of-life"
-      ],
-      "is_featured": true,
-      "featured_order": null
+      "featured_order": 4
     }
   ],
   "trending": [
