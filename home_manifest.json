@@ -1,6 +1,6 @@
 {
-  "last_update": "2026-12-31T04:03:38.161Z",
-  "current_hash": "0f3c2511",
+  "last_update": "2026-12-31T07:41:40.591Z",
+  "current_hash": "56ccbb84",
   "featured": [
     {
       "id": 343,
@@ -179,6 +179,13 @@
   ],
   "recent": [
     {
+      "id": 382,
+      "slug": "classroom_of_the_elite_season_1",
+      "name": "classroom_of_the_elite_season_1",
+      "title": "Classroom of the Elite Season 1",
+      "poster_url": "https://i.pinimg.com/originals/89/14/cb/8914cb99bfd643eaff6998878121e786.jpg"
+    },
+    {
       "id": 343,
       "slug": "marriagetoxin",
       "name": "marriagetoxin",
@@ -275,13 +282,6 @@
       "name": "jujutsu_kaisen_season_2",
       "title": "JUJUTSU KAISEN Season 2",
       "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx145064-hSNRJM03pvv1.jpg"
-    },
-    {
-      "id": 71,
-      "slug": "chainsaw_man",
-      "name": "chainsaw_man",
-      "title": "Chainsaw Man",
-      "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx127230-DdP4vAdssLoz.png"
     }
   ]
 }
