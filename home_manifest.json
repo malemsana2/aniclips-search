@@ -1,6 +1,6 @@
 {
-  "last_update": "2026-12-31T07:41:40.591Z",
-  "current_hash": "56ccbb84",
+  "last_update": "2026-12-31T07:46:55.999Z",
+  "current_hash": "f54c9e99",
   "featured": [
     {
       "id": 343,
@@ -49,6 +49,25 @@
       "featured_order": 1
     },
     {
+      "id": 382,
+      "slug": "classroom_of_the_elite_season_1",
+      "name": "classroom_of_the_elite_season_1",
+      "title": "Classroom of the Elite Season 1",
+      "title_english": "Classroom of the Elite Season 1",
+      "title_japanese": "Classroom of the Elite Season 1",
+      "poster_url": "https://i.pinimg.com/originals/89/14/cb/8914cb99bfd643eaff6998878121e786.jpg",
+      "background_url": null,
+      "description": "",
+      "genres": [
+        "Comedy"
+      ],
+      "categories": [
+        "comedy-slice-of-life"
+      ],
+      "is_featured": true,
+      "featured_order": 2
+    },
+    {
       "id": 331,
       "slug": "tokyo_ghoul",
       "name": "tokyo_ghoul",
@@ -71,7 +90,7 @@
         "dark-horror-psychological"
       ],
       "is_featured": true,
-      "featured_order": 2
+      "featured_order": 3
     },
     {
       "id": 219,
@@ -91,29 +110,6 @@
       "categories": [
         "action-shonen",
         "dark-horror-psychological"
-      ],
-      "is_featured": true,
-      "featured_order": 3
-    },
-    {
-      "id": 286,
-      "slug": "cyberpunk_edgerunners_2",
-      "name": "cyberpunk_edgerunners_2",
-      "title": "Cyberpunk: Edgerunners 2",
-      "title_english": "Cyberpunk: Edgerunners 2",
-      "title_japanese": "Cyberpunk: Edgerunners 2",
-      "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx195539-4LdfmKIHzuxr.png",
-      "background_url": "https://a.storyblok.com/f/178900/1080x1350/16bcbb101f/cyberpunk-edgerunners-2-visual-vertical.jpg/m/filters:quality(95)format(webp)",
-      "description": "",
-      "genres": [
-        "Action",
-        "Drama",
-        "Sci-Fi"
-      ],
-      "categories": [
-        "action-shonen",
-        "romance-drama",
-        "scifi-mecha"
       ],
       "is_featured": true,
       "featured_order": 4
