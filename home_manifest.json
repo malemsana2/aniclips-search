@@ -1,7 +1,26 @@
 {
-  "last_update": "2027-01-01T13:14:51.426Z",
-  "current_hash": "690a8700",
+  "last_update": "2027-01-01T13:15:16.344Z",
+  "current_hash": "700a6a20",
   "featured": [
+    {
+      "id": 382,
+      "slug": "classroom_of_the_elite_season_1",
+      "name": "classroom_of_the_elite_season_1",
+      "title": "Classroom of the Elite Season 1",
+      "title_english": "Classroom of the Elite Season 1",
+      "title_japanese": "Classroom of the Elite Season 1",
+      "poster_url": "https://i.pinimg.com/originals/89/14/cb/8914cb99bfd643eaff6998878121e786.jpg",
+      "background_url": null,
+      "description": "",
+      "genres": [
+        "Comedy"
+      ],
+      "categories": [
+        "comedy-slice-of-life"
+      ],
+      "is_featured": true,
+      "featured_order": 0
+    },
     {
       "id": 343,
       "slug": "marriagetoxin",
@@ -21,25 +40,6 @@
       "categories": [
         "action-shonen",
         "romance-drama",
-        "comedy-slice-of-life"
-      ],
-      "is_featured": true,
-      "featured_order": 0
-    },
-    {
-      "id": 382,
-      "slug": "classroom_of_the_elite_season_1",
-      "name": "classroom_of_the_elite_season_1",
-      "title": "Classroom of the Elite Season 1",
-      "title_english": "Classroom of the Elite Season 1",
-      "title_japanese": "Classroom of the Elite Season 1",
-      "poster_url": "https://i.pinimg.com/originals/89/14/cb/8914cb99bfd643eaff6998878121e786.jpg",
-      "background_url": null,
-      "description": "",
-      "genres": [
-        "Comedy"
-      ],
-      "categories": [
         "comedy-slice-of-life"
       ],
       "is_featured": true,
