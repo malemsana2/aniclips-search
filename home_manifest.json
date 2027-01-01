@@ -1,6 +1,6 @@
 {
-  "last_update": "2027-01-01T09:38:02.754Z",
-  "current_hash": "0d44bbde",
+  "last_update": "2027-01-01T13:14:51.426Z",
+  "current_hash": "690a8700",
   "featured": [
     {
       "id": 343,
@@ -176,6 +176,13 @@
   ],
   "recent": [
     {
+      "id": 383,
+      "slug": "konosuba_god_s_blessing_on_this_wonderful_world_",
+      "name": "konosuba_god_s_blessing_on_this_wonderful_world_",
+      "title": "KONOSUBA -God's blessing on this wonderful world!",
+      "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx21202-mPOr80AEjUcZ.png"
+    },
+    {
       "id": 382,
       "slug": "classroom_of_the_elite_season_1",
       "name": "classroom_of_the_elite_season_1",
@@ -272,13 +279,6 @@
       "name": "demon_slayer_kimetsu_no_yaiba_hashira_training_arc",
       "title": "Demon Slayer: Kimetsu no Yaiba Hashira Training Arc",
       "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx166240-PBV7zukIHW7V.png"
-    },
-    {
-      "id": 77,
-      "slug": "jujutsu_kaisen_season_2",
-      "name": "jujutsu_kaisen_season_2",
-      "title": "JUJUTSU KAISEN Season 2",
-      "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx145064-hSNRJM03pvv1.jpg"
     }
   ]
 }
