@@ -1,6 +1,6 @@
 {
-  "last_update": "2027-01-01T13:15:16.344Z",
-  "current_hash": "700a6a20",
+  "last_update": "2027-01-01T13:15:28.927Z",
+  "current_hash": "95cddbc9",
   "featured": [
     {
       "id": 382,
@@ -20,6 +20,29 @@
       ],
       "is_featured": true,
       "featured_order": 0
+    },
+    {
+      "id": 383,
+      "slug": "konosuba_god_s_blessing_on_this_wonderful_world_",
+      "name": "konosuba_god_s_blessing_on_this_wonderful_world_",
+      "title": "KONOSUBA -God's blessing on this wonderful world!",
+      "title_english": "KONOSUBA -God's blessing on this wonderful world!",
+      "title_japanese": "Kono Subarashii Sekai ni Shukufuku wo!",
+      "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx21202-mPOr80AEjUcZ.png",
+      "background_url": null,
+      "description": "",
+      "genres": [
+        "Adventure",
+        "Comedy",
+        "Ecchi",
+        "Fantasy"
+      ],
+      "categories": [
+        "comedy-slice-of-life",
+        "fantasy-isekai"
+      ],
+      "is_featured": true,
+      "featured_order": 1
     },
     {
       "id": 343,
@@ -43,7 +66,7 @@
         "comedy-slice-of-life"
       ],
       "is_featured": true,
-      "featured_order": 1
+      "featured_order": 2
     },
     {
       "id": 332,
@@ -65,7 +88,7 @@
         "sports"
       ],
       "is_featured": true,
-      "featured_order": 2
+      "featured_order": 3
     },
     {
       "id": 331,
@@ -88,29 +111,6 @@
       "categories": [
         "action-shonen",
         "dark-horror-psychological"
-      ],
-      "is_featured": true,
-      "featured_order": 3
-    },
-    {
-      "id": 286,
-      "slug": "cyberpunk_edgerunners_2",
-      "name": "cyberpunk_edgerunners_2",
-      "title": "Cyberpunk: Edgerunners 2",
-      "title_english": "Cyberpunk: Edgerunners 2",
-      "title_japanese": "Cyberpunk: Edgerunners 2",
-      "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx195539-4LdfmKIHzuxr.png",
-      "background_url": "https://a.storyblok.com/f/178900/1080x1350/16bcbb101f/cyberpunk-edgerunners-2-visual-vertical.jpg/m/filters:quality(95)format(webp)",
-      "description": "",
-      "genres": [
-        "Action",
-        "Drama",
-        "Sci-Fi"
-      ],
-      "categories": [
-        "action-shonen",
-        "romance-drama",
-        "scifi-mecha"
       ],
       "is_featured": true,
       "featured_order": 4
